@@ -21,3 +21,9 @@ https://showtime-watch.netlify.app
 ## 📂 GitHub Repository
 
 https://github.com/zseerat2424-lab/Show-Time
+
+## 👩‍💻 Author
+
+**Seerat Zahra**
+
+Front-End Developer
