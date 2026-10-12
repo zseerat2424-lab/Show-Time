@@ -6,7 +6,7 @@ A modern Netflix-inspired streaming platform UI built with HTML, CSS and JavaScr
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (JS)
 
   ## ✨ Features
 
